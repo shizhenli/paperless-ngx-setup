@@ -24,7 +24,7 @@ test_kicker: HOW WE TEST
 test_heading: Find the failing layer, then prove the fix.
 scope_kicker: SERVICE SCOPE
 scope_heading: What is included
-scope_note: The session covers one agreed device and one verified path. Anything outside the written scope is quoted separately before work starts.
+scope_note: This session covers one Paperless-ngx instance, one consume folder, and one sample document through OCR and search. Additional document batches, scanners, storage, or database repair are quoted before starting.
 faq_kicker: FAQ
 faq_heading: Before you book
 consult_heading: Tell us what is happening.
