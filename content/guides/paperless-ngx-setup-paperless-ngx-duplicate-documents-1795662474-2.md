@@ -17,7 +17,7 @@ You re-import a file into your Dockerized Paperless-ngx watched volume and end u
 
 ## Check the document checksum
 
-Open the duplicate records in Paperless-ngx and compare their checksums. If the checksums differ, the files are not byte-identical and deduplication will not trigger. If they match, the consumer is likely bypassing the duplicate check.
+Open the duplicate records in Paperless-ngx and compare their checksums. Byte-identical files can legitimately produce a second document: Paperless-ngx v3 allows duplicate documents by default. Do not treat every duplicate as a broken deduplication feature. Check your exact version and its duplicate handling before changing settings; distinguish a normal duplicate from a warning or a rejected import. If the checksums differ, the files are not byte-identical and deduplication will not consider them the same document.
 
 ## Inspect consumer settings
 
@@ -25,11 +25,13 @@ In the Paperless-ngx configuration, confirm that duplicate detection is enabled.
 
 ## Verify with a controlled test
 
-Create a small test file, place it in the watched volume, and let it import. Then copy the exact same file back into the watched volume and watch the logs. If a second record appears, the duplicate check is not working. If the log shows a duplicate warning, deduplication is active.
+Use a copy of a test document, not an original. Import it, then import the same copy again and read the consumer log. In v3, a second record may be expected behavior; if your configuration is set to reject duplicates, the duplicate input is removed from the consumption directory, so keep the test copy outside that directory. Verify the version, setting, and log message before deciding that deduplication is broken.
 
 ## Rollback and recovery
 
-If you changed settings, revert them one at a time and retest. To clean up existing duplicates, delete the extra record manually after confirming which one to keep. This restores the expected outcome where duplicate documents are created on re-import only when the files truly differ. For persistent **paperless ngx duplicate documents**,
+If you changed settings, revert them one at a time and retest. To clean up existing duplicates, confirm which record is authoritative before deleting anything. For persistent **paperless ngx duplicate documents**, include the Paperless-ngx version, the exact duplicate setting, the consumer log, and whether the input remained in the consume directory in your request.
+
+Official references: [Paperless-ngx v3 migration](https://docs.paperless-ngx.com/migration-v3/) and [duplicate document behavior](https://docs.paperless-ngx.com/usage/#duplicate-documents).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
 
