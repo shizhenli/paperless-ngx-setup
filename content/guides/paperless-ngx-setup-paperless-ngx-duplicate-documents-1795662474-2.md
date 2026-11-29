@@ -31,7 +31,7 @@ Use a copy of a test document, not an original. Import it, then import the same 
 
 If you changed settings, revert them one at a time and retest. To clean up existing duplicates, confirm which record is authoritative before deleting anything. For persistent **paperless ngx duplicate documents**, include the Paperless-ngx version, the exact duplicate setting, the consumer log, and whether the input remained in the consume directory in your request.
 
-Official references: [Paperless-ngx v3 migration](https://docs.paperless-ngx.com/migration-v3/) and [duplicate document behavior](https://docs.paperless-ngx.com/usage/#duplicate-documents).
+Official references: [Paperless-ngx duplicate handling changes](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/migration-v3.md#duplicate-handling-changes) and [duplicate document behavior](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/usage.md#duplicate-documents).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
 
