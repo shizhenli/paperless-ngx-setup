@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Task Queue Stuck: Clear the Consume Queue Safely"
 description: "A file sits in the Paperless-ngx consume queue and never becomes searchable. Follow these checks to diagnose a stuck task and recover the document safely."
-seo_title: "Paperless-ngx Task Queue Stuck: Fix a File Stuck in Consume"
+seo_title: "Paperless-ngx Task Queue Stuck: Clear the Consume Queue Safely"
 seo_description: "A file sits in the Paperless-ngx consume queue and never becomes searchable. Follow these checks to diagnose a stuck task and recover the document safely."
 keywords:
   - "paperless ngx task queue stuck"

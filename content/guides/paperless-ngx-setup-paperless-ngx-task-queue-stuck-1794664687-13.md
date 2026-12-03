@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Task Queue Stuck: Diagnose a File That Never Leaves Consume"
 description: "A file remains in the consume queue and never becomes searchable. Follow these checks to diagnose a paperless ngx task queue stuck in Docker and restore normal processing."
-seo_title: "Paperless-ngx Task Queue Stuck: Fix a File Stuck in Consume"
+seo_title: "Paperless-ngx Task Queue Stuck: Diagnose a File That Never Leaves Consume"
 seo_description: "A file remains in the consume queue and never becomes searchable. Follow these checks to diagnose a paperless ngx task queue stuck in Docker and restore normal processing."
 keywords:
   - "paperless ngx task queue stuck"

@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx OCR Not Working: Why Your PDF Imports With an Empty Text Layer"
 description: "Troubleshoot Paperless-ngx OCR not working when a PDF imports with an empty text layer. Check Docker OCR language, permissions, and verify with a controlled test."
-seo_title: "Paperless-ngx OCR Not Working: Fix Empty Text Layer in Docker"
+seo_title: "Paperless-ngx OCR Not Working: Why Your PDF Imports With an Empty Text Layer"
 seo_description: "Troubleshoot Paperless-ngx OCR not working when a PDF imports with an empty text layer. Check Docker OCR language, permissions, and verify with a controlled test."
 keywords:
   - "paperless ngx ocr not working"

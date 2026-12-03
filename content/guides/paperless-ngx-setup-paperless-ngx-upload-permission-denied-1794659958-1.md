@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Upload Permission Denied: Fix Docker Volume Access"
 description: "Resolve paperless ngx upload permission denied in Docker by checking volume ownership, container user, and write access to the document store."
-seo_title: "Paperless-ngx Upload Permission Denied: Docker Volume Fix"
+seo_title: "Paperless-ngx Upload Permission Denied: Fix Docker Volume Access"
 seo_description: "Resolve paperless ngx upload permission denied in Docker by checking volume ownership, container user, and write access to the document store."
 keywords:
   - "paperless ngx upload permission denied"

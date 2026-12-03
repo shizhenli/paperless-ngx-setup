@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx PDF Not Indexed: When OCR Produces an Empty Document"
 description: "Troubleshoot Paperless-ngx when a PDF imports but its text layer is empty, so OCR produces an empty document and the file stays unsearchable."
-seo_title: "Paperless-ngx PDF Not Indexed: Fix Empty OCR Text Layer"
+seo_title: "Paperless-ngx PDF Not Indexed: When OCR Produces an Empty Document"
 seo_description: "Troubleshoot Paperless-ngx when a PDF imports but its text layer is empty, so OCR produces an empty document and the file stays unsearchable."
 keywords:
   - "paperless ngx pdf not indexed"

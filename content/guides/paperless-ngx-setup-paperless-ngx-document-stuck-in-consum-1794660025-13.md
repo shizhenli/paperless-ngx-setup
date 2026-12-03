@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Docker Consume Queue Stuck: Diagnose the Watched Volume Before It Clears"
 description: "A file remains in the Paperless-ngx consume queue and never becomes searchable. Diagnose the Docker watched volume, permissions, and consumer logs to restore processing."
-seo_title: "Paperless-ngx Document Stuck in Consume: Docker Watched Volume Fix"
+seo_title: "Paperless-ngx Docker Consume Queue Stuck: Diagnose the Watched Volume Before It Clears"
 seo_description: "A file remains in the Paperless-ngx consume queue and never becomes searchable. Diagnose the Docker watched volume, permissions, and consumer logs to restore processing."
 keywords:
   - "paperless ngx document stuck in consume"

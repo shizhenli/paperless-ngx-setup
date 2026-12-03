@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Permission Denied: Diagnose Docker Volume Access"
 description: "Troubleshoot Paperless-ngx permission denied errors in Docker when the container cannot read the import volume or write the document store. Step-by-step checks and verification."
-seo_title: "Paperless-ngx Permission Denied: Fix Docker Import Volume Access"
+seo_title: "Paperless-ngx Permission Denied: Diagnose Docker Volume Access"
 seo_description: "Troubleshoot Paperless-ngx permission denied errors in Docker when the container cannot read the import volume or write the document store. Step-by-step checks and verification."
 keywords:
   - "paperless ngx permission denied"

@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Duplicate Documents on Re-import: Fix the Watched Volume Deduplication"
 description: "Troubleshoot Paperless-ngx duplicate documents when re-importing from a watched volume. Check deduplication settings, file checksums, and verification steps."
-seo_title: "Paperless-ngx Duplicate Documents on Re-import: Fix Deduplication"
+seo_title: "Paperless-ngx Duplicate Documents on Re-import: Fix the Watched Volume Deduplication"
 seo_description: "Troubleshoot Paperless-ngx duplicate documents when re-importing from a watched volume. Check deduplication settings, file checksums, and verification steps."
 keywords:
   - "paperless ngx duplicate documents"

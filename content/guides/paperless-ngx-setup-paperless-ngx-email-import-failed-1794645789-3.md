@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Email Import Failed: Diagnose the Mail Rule and Restore Delivery"
 description: "Troubleshoot Paperless-ngx email import when the mail rule runs but messages or attachments never reach the inbox. Check IMAP, filters, and container logs."
-seo_title: "Paperless-ngx Email Import Failed: Fix Mail Rule Delivery"
+seo_title: "Paperless-ngx Email Import Failed: Diagnose the Mail Rule and Restore Delivery"
 seo_description: "Troubleshoot Paperless-ngx email import when the mail rule runs but messages or attachments never reach the inbox. Check IMAP, filters, and container logs."
 keywords:
   - "paperless ngx email import failed"

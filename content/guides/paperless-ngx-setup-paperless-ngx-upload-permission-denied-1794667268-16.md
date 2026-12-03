@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Upload Permission Denied: Diagnose Volume Access Before Changing Permissions"
 description: "Troubleshoot paperless ngx upload permission denied in Docker by checking UID/GID ownership, mount paths, and write access to the import and document volumes, then verify with a controlled test."
-seo_title: "Paperless-ngx Upload Permission Denied: Fix Docker Volume Access"
+seo_title: "Paperless-ngx Upload Permission Denied: Diagnose Volume Access Before Changing Permissions"
 seo_description: "Troubleshoot paperless ngx upload permission denied in Docker by checking UID/GID ownership, mount paths, and write access to the import and document volumes, then verify with a controlled test."
 keywords:
   - "paperless ngx upload permission denied"

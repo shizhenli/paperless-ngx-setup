@@ -1,7 +1,7 @@
 ---
 title: "Watched Import Folder Not Detected in Paperless-ngx Docker: A Practical Diagnosis"
 description: "Files placed in the watched import folder are ignored by Paperless-ngx in Docker. Follow these checks to diagnose why the watched volume is not detected and restore automatic imports."
-seo_title: "Paperless-ngx Import Folder Not Detected: Fix the Watched Volume"
+seo_title: "Watched Import Folder Not Detected in Paperless-ngx Docker: A Practical Diagnosis"
 seo_description: "Files placed in the watched import folder are ignored by Paperless-ngx in Docker. Follow these checks to diagnose why the watched volume is not detected and restore automatic imports."
 keywords:
   - "paperless ngx import folder not detected"

@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx OCR Empty Text Layer: Quick Fix for Docker Watched Import"
 description: "Troubleshoot Paperless-ngx OCR producing empty documents in Docker. Check OCR language, permissions, and run a verification test to restore searchable text."
-seo_title: "Paperless-ngx OCR Not Working: Fix Empty Text Layer in Docker"
+seo_title: "Paperless-ngx OCR Empty Text Layer: Quick Fix for Docker Watched Import"
 seo_description: "Troubleshoot Paperless-ngx OCR producing empty documents in Docker. Check OCR language, permissions, and run a verification test to restore searchable text."
 keywords:
   - "paperless ngx ocr not working"

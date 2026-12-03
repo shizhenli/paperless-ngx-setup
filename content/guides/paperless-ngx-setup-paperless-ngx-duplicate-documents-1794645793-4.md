@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Duplicate Documents on Re-import: Fix the Deduplication Check"
 description: "Troubleshoot Paperless-ngx duplicate documents when the same file in a watched Docker volume imports twice. Check checksums, consumer logs, and task settings, then verify with a test file."
-seo_title: "Paperless-ngx Duplicate Documents: Fix Re-import Deduplication"
+seo_title: "Paperless-ngx Duplicate Documents on Re-import: Fix the Deduplication Check"
 seo_description: "Troubleshoot Paperless-ngx duplicate documents when the same file in a watched Docker volume imports twice. Check checksums, consumer logs, and task settings, then verify with a test file."
 keywords:
   - "paperless ngx duplicate documents"

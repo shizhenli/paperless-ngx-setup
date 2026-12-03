@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Task Queue Stuck: Why a File Never Leaves the Consume Queue"
 description: "A file sits in the Paperless-ngx consume queue and never becomes searchable. Check worker state, volume permissions, and queue depth, then verify with a test file."
-seo_title: "Paperless-ngx Task Queue Stuck: Fix a File Stuck in Consume"
+seo_title: "Paperless-ngx Task Queue Stuck: Why a File Never Leaves the Consume Queue"
 seo_description: "A file sits in the Paperless-ngx consume queue and never becomes searchable. Check worker state, volume permissions, and queue depth, then verify with a test file."
 keywords:
   - "paperless ngx task queue stuck"

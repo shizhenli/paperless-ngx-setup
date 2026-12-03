@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx PDF Not Indexed: Diagnose an Empty OCR Text Layer"
 description: "Troubleshoot a Paperless-ngx PDF that imports but has an empty text layer. Check OCR language, image quality, and Docker volume permissions, then verify search and recover safely."
-seo_title: "Paperless-ngx PDF Not Indexed: Fix Empty OCR Text Layer"
+seo_title: "Paperless-ngx PDF Not Indexed: Diagnose an Empty OCR Text Layer"
 seo_description: "Troubleshoot a Paperless-ngx PDF that imports but has an empty text layer. Check OCR language, image quality, and Docker volume permissions, then verify search and recover safely."
 keywords:
   - "paperless ngx pdf not indexed"

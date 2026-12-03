@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Duplicate Documents on Re-import: A Practical Fix"
 description: "Troubleshoot Paperless-ngx duplicate documents on re-import in Docker. Check checksum storage, folder permissions, and verify deduplication with a test file."
-seo_title: "Paperless-ngx Duplicate Documents on Re-import: Fix Deduplication"
+seo_title: "Paperless-ngx Duplicate Documents on Re-import: A Practical Fix"
 seo_description: "Troubleshoot Paperless-ngx duplicate documents on re-import in Docker. Check checksum storage, folder permissions, and verify deduplication with a test file."
 keywords:
   - "paperless ngx duplicate documents"

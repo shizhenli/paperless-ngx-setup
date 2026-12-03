@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Email Import Fails: Diagnose the Mail Rule Before It Consumes"
 description: "Troubleshoot Paperless-ngx email import failures in Docker: check mail rule filters, container logs, and attachment handling, then verify with a test message."
-seo_title: "Paperless-ngx Email Import Failed: Fix Mail Rule Delivery"
+seo_title: "Paperless-ngx Email Import Fails: Diagnose the Mail Rule Before It Consumes"
 seo_description: "Troubleshoot Paperless-ngx email import failures in Docker: check mail rule filters, container logs, and attachment handling, then verify with a test message."
 keywords:
   - "paperless ngx email import failed"

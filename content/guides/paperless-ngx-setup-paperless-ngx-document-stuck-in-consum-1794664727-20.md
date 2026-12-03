@@ -1,7 +1,7 @@
 ---
 title: "Paperless-ngx Document Stuck in Consume: A Docker Watched Volume Diagnosis"
 description: "Troubleshoot a Paperless-ngx document stuck in the consume queue in Docker with a watched import volume. Step-by-step checks, verification, and rollback."
-seo_title: "Paperless-ngx Document Stuck in Consume: Docker Watched Volume Fix"
+seo_title: "Paperless-ngx Document Stuck in Consume: A Docker Watched Volume Diagnosis"
 seo_description: "Troubleshoot a Paperless-ngx document stuck in the consume queue in Docker with a watched import volume. Step-by-step checks, verification, and rollback."
 keywords:
   - "paperless ngx document stuck in consume"
