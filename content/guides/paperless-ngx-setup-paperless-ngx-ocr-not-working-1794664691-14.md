@@ -27,8 +27,6 @@ Create a small text PDF, place it in the watched volume, and wait for consumptio
 ## Rollback and recovery
 Before changing OCR settings, note your current values. If a change makes things worse, restore the previous configuration and re-import a copy of the original file. Keep the original PDF until you confirm the text layer is correct.
 
-If these checks do not resolve your **paperless ngx ocr not working** issue,
+If these checks do not resolve your **paperless ngx ocr not working** issue, [ask for help](/#consult) with your logs and a sample file.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and a sample file.

@@ -29,8 +29,6 @@ Import a known file, note its checksum, then re-import the exact same bytes. The
 
 ## Rollback and recovery
 
-If duplicates already exist, delete the extra records from the admin interface after confirming which is the original. Keep a backup of the database before bulk cleanup. For guided diagnosis,
+If duplicates already exist, delete the extra records from the admin interface after confirming which is the original. Keep a backup of the database before bulk cleanup. For guided diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

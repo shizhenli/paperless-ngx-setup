@@ -31,8 +31,6 @@ Send a test email that exactly matches your rule's filter from an allowed sender
 
 Before changing filters, note the original settings. If a change makes things worse, restore the previous rule and re-enable it. If messages were consumed but not stored, check the consumption folder for orphaned files before retrying.
 
-If the logs remain silent,
+If the logs remain silent, [ask for help](/#consult) with the exact log lines and rule settings.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the exact log lines and rule settings.

@@ -6,6 +6,7 @@ seo_description: "Troubleshoot Paperless-ngx duplicate documents on re-import in
 keywords:
   - "paperless ngx duplicate documents"
 date: 2026-11-28T22:16:04+08:00
+lastmod: 2026-11-29T21:35:58+08:00
 publishDate: 2026-11-28T22:16:04+08:00
 draft: false
 categories:

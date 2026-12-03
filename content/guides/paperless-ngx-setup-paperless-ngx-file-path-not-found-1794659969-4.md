@@ -35,8 +35,6 @@ Place a small text file in the watched folder. Watch the container logs for cons
 
 If a configuration change breaks startup, revert to your previous Compose file and restart. Keep a backup of working settings before editing.
 
-If the path still fails after these checks,
+If the path still fails after these checks, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

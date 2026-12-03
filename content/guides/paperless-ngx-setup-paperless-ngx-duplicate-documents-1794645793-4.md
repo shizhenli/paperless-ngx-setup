@@ -33,10 +33,8 @@ Create a small text file, let it import, then copy it back into the watched fold
 
 ## Recovery note
 
-If duplicates already exist, delete the extra records from the UI after confirming which one holds your tags and correspondences. Keep a database backup before bulk cleanup. For a guided review of your compose configuration,
+If duplicates already exist, delete the extra records from the UI after confirming which one holds your tags and correspondences. Keep a database backup before bulk cleanup. For a guided review of your compose configuration, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).
 
 This isolates whether **paperless ngx duplicate documents** come from configuration or from the volume itself.

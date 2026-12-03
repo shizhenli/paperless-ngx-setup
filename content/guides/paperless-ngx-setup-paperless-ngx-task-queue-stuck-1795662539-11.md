@@ -29,8 +29,6 @@ Drop a small, text-based PDF into the watched folder. Watch the queue for two mi
 
 ## Rollback and recovery
 
-If you changed permissions or compose settings, revert them and restart the stack with `docker compose down && docker compose up -d`. The original file remains in the consume folder, so no data is lost. If the queue still will not move,
+If you changed permissions or compose settings, revert them and restart the stack with `docker compose down && docker compose up -d`. The original file remains in the consume folder, so no data is lost. If the queue still will not move, [ask for help](/#consult) with your task ID and recent consumer logs.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your task ID and recent consumer logs.

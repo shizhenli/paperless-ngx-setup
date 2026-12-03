@@ -29,10 +29,8 @@ Create a simple test: place a clear, high-contrast scanned PDF into the watched 
 
 ## Rollback and Recovery
 
-If changes to environment variables worsen behavior, revert them and restart the container. For documents already imported with empty text, delete and re-import after fixing the configuration. If the issue persists,
+If changes to environment variables worsen behavior, revert them and restart the container. For documents already imported with empty text, delete and re-import after fixing the configuration. If the issue persists, [ask for help](/#consult) with your logs and a sample PDF.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and a sample PDF.
 
 This targeted check should resolve most **paperless ngx ocr empty text** cases.

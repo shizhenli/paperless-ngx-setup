@@ -35,8 +35,6 @@ Place a small PDF in the import volume and watch `docker compose logs -f webserv
 
 Before changing ownership, record the original owner with `ls -ln`. If the fix causes other services to lose access, restore ownership with `sudo chown -R original_user:original_group /path/to/import /path/to/data` and re-check the container UID.
 
-If ownership changes do not resolve it,
+If ownership changes do not resolve it, [ask for help](/#consult) with the `id` output and `ls -ln` results.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the `id` output and `ls -ln` results.

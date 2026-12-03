@@ -29,10 +29,8 @@ Drop a fresh PDF into the watched volume, wait for consumption, then copy the sa
 
 ## Rollback and recovery
 
-If duplicates already exist, delete the extra record in the UI (the original remains). If you changed import settings, revert them if the test fails. For deeper diagnosis,
+If duplicates already exist, delete the extra record in the UI (the original remains). If you changed import settings, revert them if the test fails. For deeper diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).
 
 If duplicates persist after these checks, the issue is likely **paperless ngx duplicate documents** caused by a checksum mismatch, so re-examine the file source.

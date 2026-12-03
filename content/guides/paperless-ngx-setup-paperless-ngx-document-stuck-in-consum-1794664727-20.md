@@ -31,8 +31,6 @@ Copy a simple text-based PDF into the watched volume. Watch the logs for success
 
 If you changed permissions or mappings, revert them before retrying. To clear a stuck entry, stop the container, move the file out of the consume volume, restart, then place it back. This forces a fresh queue entry without losing the original.
 
-If the file still won't move after these checks,
+If the file still won't move after these checks, [ask for help](/#consult) with your logs and compose file.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and compose file.

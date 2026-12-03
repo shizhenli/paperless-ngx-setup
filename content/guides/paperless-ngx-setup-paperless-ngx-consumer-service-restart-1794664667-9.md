@@ -29,8 +29,6 @@ Drop a small, known-good PDF into the watched volume. Wait for the consumer to p
 
 ## Rollback and recovery
 
-If the restart does not clear the queue, stop the consumer, move the stuck file out of the watched volume, and restart the stack. Keep the original file safe so you can re-import it once the service is healthy. For deeper diagnosis,
+If the restart does not clear the queue, stop the consumer, move the stuck file out of the watched volume, and restart the stack. Keep the original file safe so you can re-import it once the service is healthy. For deeper diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

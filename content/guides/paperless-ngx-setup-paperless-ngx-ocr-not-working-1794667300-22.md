@@ -31,8 +31,6 @@ Drop a simple, high-contrast scanned page into the watched volume and wait for i
 
 Before editing compose settings, copy your current file. If a change makes imports worse, restore the backup and recreate the container. You can also re-run consumption on the affected document after fixing the cause.
 
-If these checks do not restore OCR,
+If these checks do not restore OCR, [ask for help](/#consult) with your compose file and logs.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your compose file and logs.

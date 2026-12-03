@@ -30,8 +30,6 @@ Create a simple text PDF, drop it into the consume folder, and wait for the cons
 ## Rollback and recovery
 Before changing permissions or reinstalling OCR tools, back up the database and the consume folder. If a fix makes things worse, restore the backup and remove the failed document from the queue with `docker compose restart webserver consumer`.
 
-If the logs still show OCR failures after these checks,
+If the logs still show OCR failures after these checks, [ask for help](/#consult) with the exact error lines and your compose file.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the exact error lines and your compose file.

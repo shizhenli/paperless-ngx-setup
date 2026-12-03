@@ -28,8 +28,6 @@ Place a known scanned PDF into the consume folder, wait for the consumer to fini
 
 ## Rollback and recovery
 
-Before changing environment variables, back up `docker-compose.yml` and the `data` volume. If a language change breaks consumption, revert `PAPERLESS_OCR_LANGUAGE` and restart the container. For persistent failures,
+Before changing environment variables, back up `docker-compose.yml` and the `data` volume. If a language change breaks consumption, revert `PAPERLESS_OCR_LANGUAGE` and restart the container. For persistent failures, [ask for help](/#consult) with your logs and compose file.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and compose file.

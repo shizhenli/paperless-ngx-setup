@@ -41,8 +41,6 @@ Create a small text file, copy it to the consume folder, and wait for import. Th
 ## Rollback and recovery
 If you've already created duplicates, delete the extra records manually via the web UI. Before making changes, back up your database and media folder. If the fix causes import failures, revert the environment variable and restart.
 
-For persistent issues with **paperless ngx duplicate documents**,
+For persistent issues with **paperless ngx duplicate documents**, [ask for help](/#consult) to diagnose your specific setup.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) to diagnose your specific setup.

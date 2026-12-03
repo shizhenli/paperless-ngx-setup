@@ -29,8 +29,6 @@ After the restart, watch the queue. The file should leave the queue and appear i
 
 ## Rollback and Recovery
 
-If the restart does not clear the queue, do not delete the original file. Move it out of the watched volume, confirm the queue is empty, then place a copy back to retry. Keep the original until the document is searchable. If the queue still stalls,
+If the restart does not clear the queue, do not delete the original file. Move it out of the watched volume, confirm the queue is empty, then place a copy back to retry. Keep the original until the document is searchable. If the queue still stalls, [ask for help](/#consult) with your logs and compose configuration.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and compose configuration.

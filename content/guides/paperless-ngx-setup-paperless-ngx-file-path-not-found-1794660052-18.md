@@ -33,8 +33,6 @@ Create a small text file directly inside the container: `docker exec -it paperle
 
 ## Rollback and recovery
 
-If a recent Compose edit caused the failure, restore the previous `docker-compose.yml` and run `docker compose up -d`. Files already moved into the consume folder remain queued; no data is lost. If the mapping still fails after rollback,
+If a recent Compose edit caused the failure, restore the previous `docker-compose.yml` and run `docker compose up -d`. Files already moved into the consume folder remain queued; no data is lost. If the mapping still fails after rollback, [ask for help](/#consult) with your Compose volume lines and the `ls` output.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your Compose volume lines and the `ls` output.

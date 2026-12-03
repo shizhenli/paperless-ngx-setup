@@ -31,8 +31,6 @@ Create a simple scanned PDF with known text, drop it into the watched volume, an
 
 Before changing language packs or permissions, back up your database and consume folder. If a change makes things worse, restore the backup and revert the Docker configuration to the last working state.
 
-If these checks don't restore OCR,
+If these checks don't restore OCR, [ask for help](/#consult) with your container logs and test file details.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your container logs and test file details.

@@ -29,8 +29,6 @@ Place a small, known-good PDF into the watched volume and watch the consumer log
 
 ## Rollback and recovery
 
-Before restarting, copy the stuck file out of the consume directory to a safe location. Then restart only the consumer service. If processing still fails, restore your previous compose configuration and re-add the file. If you need a second pair of eyes,
+Before restarting, copy the stuck file out of the consume directory to a safe location. Then restart only the consumer service. If processing still fails, restore your previous compose configuration and re-add the file. If you need a second pair of eyes, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

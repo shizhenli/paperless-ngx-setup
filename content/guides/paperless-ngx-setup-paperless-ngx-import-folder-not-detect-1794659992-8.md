@@ -35,8 +35,6 @@ Create a small text file directly inside the host folder, wait up to one minute,
 
 If a compose or permission change breaks startup, restore your previous compose file and restart the container before retrying. Keep a copy of the working configuration.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

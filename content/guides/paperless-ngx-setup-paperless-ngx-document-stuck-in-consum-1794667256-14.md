@@ -29,8 +29,6 @@ Place a small plain-text file into the watched volume. Within one minute it shou
 
 ## Rollback and recovery
 
-Before changing permissions or restarting, copy the stuck file out of the consume volume to a safe location. If a restart does not clear the queue, move the file back to the host, confirm the container is healthy, and re-add it once. For deeper queue inspection,
+Before changing permissions or restarting, copy the stuck file out of the consume volume to a safe location. If a restart does not clear the queue, move the file back to the host, confirm the container is healthy, and re-add it once. For deeper queue inspection, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

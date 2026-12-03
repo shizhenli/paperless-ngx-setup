@@ -41,8 +41,6 @@ Send a single test email that matches the rule exactly. Watch the log for a cons
 
 ## Rollback and recovery
 
-If a change made things worse, revert the compose file and restart the stack. Your original documents remain in the data volume, so no import history is lost. For deeper diagnosis,
+If a change made things worse, revert the compose file and restart the stack. Your original documents remain in the data volume, so no import history is lost. For deeper diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

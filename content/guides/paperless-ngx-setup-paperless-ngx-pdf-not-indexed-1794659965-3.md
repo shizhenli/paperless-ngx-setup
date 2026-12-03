@@ -37,8 +37,6 @@ Place a known-good text PDF into the watched volume and wait for consumption. Se
 
 If a configuration change caused the failure, revert `PAPERLESS_OCR_LANGUAGE` to its previous value and restart the containers with `docker compose up -d`. Re-import the affected PDF after deleting the failed document, so the consumer processes it fresh.
 
-If the **paperless ngx pdf not indexed** symptom persists after these checks,
+If the **paperless ngx pdf not indexed** symptom persists after these checks, [ask for help](/#consult) with your logs and a sample page.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and a sample page.

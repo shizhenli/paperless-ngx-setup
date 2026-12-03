@@ -29,8 +29,6 @@ Place a single small PDF in the host watched folder, then run `docker compose ex
 
 ## Rollback and recovery
 
-If a compose edit makes things worse, restore the previous `docker-compose.yml` from backup and run `docker compose up -d` to return to the last known state. Keep the test PDF out of the folder until detection works, so you do not create duplicate imports. If the mapping still fails after these checks,
+If a compose edit makes things worse, restore the previous `docker-compose.yml` from backup and run `docker compose up -d` to return to the last known state. Keep the test PDF out of the folder until detection works, so you do not create duplicate imports. If the mapping still fails after these checks, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

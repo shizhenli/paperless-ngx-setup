@@ -59,8 +59,6 @@ Then watch logs for a new consume task. If the file is picked up, the folder is 
 
 If changes to docker-compose.yml break startup, revert to your previous volume mapping and restart. Keep a backup of the compose file before editing.
 
-If the folder still isn't detected after these checks,
+If the folder still isn't detected after these checks, [ask for help](/#consult) with your compose file and logs.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your compose file and logs.

@@ -33,8 +33,6 @@ Place a small PDF into the import volume and watch the logs with `docker logs -f
 
 If the change causes other services to lose access, restore the previous ownership with `sudo chown -R <old-uid>:<old-gid> /path/to/import /path/to/data` and recheck the compose user mapping before retrying.
 
-If the error persists after these checks,
+If the error persists after these checks, [ask for help](/#consult) with your container ID output and mount inspection results.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your container ID output and mount inspection results.

@@ -35,8 +35,6 @@ Send a test email that matches the rule exactly, with a simple PDF attachment. W
 
 If a change makes things worse, disable the rule, restore the previous settings, and re-enable it. Keep a copy of the original rule configuration before editing.
 
-If the logs stay silent after these checks,
+If the logs stay silent after these checks, [ask for help](/#consult) with the log excerpt and rule settings.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the log excerpt and rule settings.

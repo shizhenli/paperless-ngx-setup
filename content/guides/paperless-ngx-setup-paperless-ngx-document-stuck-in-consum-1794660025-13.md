@@ -29,8 +29,6 @@ Create a small plain-text file in the watched folder and wait up to two minutes.
 
 ## Rollback and recovery
 
-Before changing ownership or compose settings, note the current UID/GID and volume paths so you can revert. If a restart makes things worse, restore the previous `docker-compose.yml` and restart the stack. For persistent cases,
+Before changing ownership or compose settings, note the current UID/GID and volume paths so you can revert. If a restart makes things worse, restore the previous `docker-compose.yml` and restart the stack. For persistent cases, [ask for help](/#consult) with your logs and compose file.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and compose file.

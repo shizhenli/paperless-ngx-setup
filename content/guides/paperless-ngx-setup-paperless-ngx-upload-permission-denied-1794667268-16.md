@@ -33,8 +33,6 @@ Create a small text file on the host inside the import folder, wait for the cons
 
 ## Rollback note
 
-If the change breaks other services, restore the previous ownership with your recorded UID/GID values and restart. If the cause remains unclear,
+If the change breaks other services, restore the previous ownership with your recorded UID/GID values and restart. If the cause remains unclear, [ask for help](/#consult) before making broader permission changes.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) before making broader permission changes.

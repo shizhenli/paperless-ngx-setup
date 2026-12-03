@@ -29,8 +29,6 @@ Correct ownership on the host with `chown -R 1000:1000 /path/to/import /path/to/
 
 ## Rollback note
 
-If you changed ownership broadly, record the original owner with `stat` before editing so you can restore it if another service depends on those files. If the issue persists after ownership and mount checks,
+If you changed ownership broadly, record the original owner with `stat` before editing so you can restore it if another service depends on those files. If the issue persists after ownership and mount checks, [ask for help](/#consult) with your `id` output and mount inspection results.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your `id` output and mount inspection results.

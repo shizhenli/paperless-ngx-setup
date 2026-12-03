@@ -35,8 +35,6 @@ Create a small text file on the host inside the watched folder: `echo test > ./c
 
 If you changed volume paths or permissions and imports still fail, revert to your last working `docker-compose.yml` and restart. Keep a backup of the compose file before editing.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult) with your compose file and container logs.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your compose file and container logs.

@@ -31,8 +31,6 @@ Create a test file in the import volume from the host, then check the container 
 
 If permissions break other services, revert ownership to the previous values you recorded. Keep a note of original UID/GID before changes. For persistent issues, stop the container, correct ownership, and start it again rather than editing files inside the container.
 
-If the checks still fail,
+If the checks still fail, [ask for help](/#consult) with your `docker inspect` output and directory listings.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your `docker inspect` output and directory listings.

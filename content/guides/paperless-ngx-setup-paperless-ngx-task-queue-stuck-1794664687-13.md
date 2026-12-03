@@ -27,10 +27,8 @@ Place a small, known-good PDF into the consume volume and watch the task list. I
 
 ## Recovery and rollback
 
-Before changing anything, copy the stuck file out of the consume volume. If you restarted services and the queue still will not clear, stop the stack with `docker compose down`, restart it, and re-add the file. Keep the original copy until the document appears in search. If the queue remains stuck after these checks,
+Before changing anything, copy the stuck file out of the consume volume. If you restarted services and the queue still will not clear, stop the stack with `docker compose down`, restart it, and re-add the file. Keep the original copy until the document appears in search. If the queue remains stuck after these checks, [ask for help](/#consult) with the task ID and the relevant log lines.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the task ID and the relevant log lines.
 
 A **paperless ngx task queue stuck** at consume is usually a worker, ownership, or broker issue, and the checks above isolate which one.

@@ -37,10 +37,8 @@ After the test document finishes consuming, open it and try selecting text. If t
 
 ## Rollback and recovery
 
-Before changing OCR settings, note your current `PAPERLESS_OCR_LANGUAGE` value and keep a copy of the original PDF. If a configuration change makes things worse, restore the previous value and re-consume the document from the original file. For persistent cases,
+Before changing OCR settings, note your current `PAPERLESS_OCR_LANGUAGE` value and keep a copy of the original PDF. If a configuration change makes things worse, restore the previous value and re-consume the document from the original file. For persistent cases, [ask for help](/#consult) with the consumer log excerpt and the manual OCR result.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the consumer log excerpt and the manual OCR result.
 
 A controlled diagnosis here prevents repeated empty imports and restores searchable text.

@@ -33,8 +33,6 @@ Place a small text file in the consume volume. Within one minute, it should disa
 
 ## Rollback and Recovery
 
-If the restart causes repeated crashes, stop the container and review the last error. Revert any recent compose changes before retrying. For persistent queue stalls,
+If the restart causes repeated crashes, stop the container and review the last error. Revert any recent compose changes before retrying. For persistent queue stalls, [ask for help](/#consult) with your logs and compose file.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and compose file.

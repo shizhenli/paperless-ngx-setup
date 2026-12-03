@@ -29,8 +29,6 @@ Create a test file on the host inside the import volume: `touch /path/to/import/
 
 ## Rollback note
 
-If the container fails to start after changing UID/GID, revert the compose variables and run `docker compose up -d` again. Ownership changes on the host are reversible with your backup or previous owner values. For guided diagnosis,
+If the container fails to start after changing UID/GID, revert the compose variables and run `docker compose up -d` again. Ownership changes on the host are reversible with your backup or previous owner values. For guided diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Verification test: create a file inside the container with `docker exec -it pape
 
 ## Rollback and recovery
 
-Before changing ownership, note the original UID/GID. If Paperless-ngx or another service breaks, restore the previous ownership with `chown -R olduid:oldgid` on the same paths. Keep a backup of the data directory before recursive changes. If the mismatch persists after restart,
+Before changing ownership, note the original UID/GID. If Paperless-ngx or another service breaks, restore the previous ownership with `chown -R olduid:oldgid` on the same paths. Keep a backup of the data directory before recursive changes. If the mismatch persists after restart, [ask for help](/#consult) with your `id` output and `ls -ln` results.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your `id` output and `ls -ln` results.

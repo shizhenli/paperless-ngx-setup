@@ -35,8 +35,6 @@ Create a small text file on the host: `echo test > /path/to/consume/test.txt`. W
 
 If changes break startup, revert your `docker-compose.yml` to the previous version and run `docker compose up -d`. Your original documents remain safe in the data volume.
 
-If the **paperless ngx import folder not detected** issue persists after these checks,
+If the **paperless ngx import folder not detected** issue persists after these checks, [ask for help](/#consult) with your compose file and logs.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your compose file and logs.

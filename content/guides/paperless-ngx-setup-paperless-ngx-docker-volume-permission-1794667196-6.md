@@ -29,8 +29,6 @@ Place a small test file in the host import folder, then run `docker compose exec
 
 ## Rollback and recovery
 
-If changes make things worse, restore the previous ownership with `sudo chown -R root:root /path/to/import` and revert compose edits. Keep a backup of the media directory before bulk chown operations. If the error persists after these checks,
+If changes make things worse, restore the previous ownership with `sudo chown -R root:root /path/to/import` and revert compose edits. Keep a backup of the media directory before bulk chown operations. If the error persists after these checks, [ask for help](/#consult) with your compose snippet and `ls -ln` output.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your compose snippet and `ls -ln` output.

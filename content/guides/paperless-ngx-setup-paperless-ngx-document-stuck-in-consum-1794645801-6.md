@@ -35,8 +35,6 @@ Create a small text file in the watched volume and watch the logs. A healthy con
 
 If you changed ownership or paths, revert to the previous compose configuration and restart the stack. Remove any partially consumed file from the queue before retrying to avoid duplicate entries.
 
-If the queue still will not clear,
+If the queue still will not clear, [ask for help](/#consult) with your logs and compose file.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and compose file.

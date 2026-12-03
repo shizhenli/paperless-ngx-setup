@@ -29,8 +29,6 @@ Drop a small, known-good PDF or TXT file into the watched volume. Watch the queu
 
 ## Recovery note
 
-Before changing anything, copy the stuck file out of the consume volume. If you restart the consumer and the task still does not clear, move the file to a temporary folder, restart the stack, and re-import it once. This avoids a loop without deleting your source. If the queue remains stuck after these checks,
+Before changing anything, copy the stuck file out of the consume volume. If you restart the consumer and the task still does not clear, move the file to a temporary folder, restart the stack, and re-import it once. This avoids a loop without deleting your source. If the queue remains stuck after these checks, [ask for help](/#consult) with the consumer log excerpt and the file details.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the consumer log excerpt and the file details.

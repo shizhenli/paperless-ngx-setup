@@ -35,8 +35,6 @@ Drop a small text file into the host watched folder. Watch `docker logs -f <cont
 
 ## Rollback and recovery
 
-If a change makes things worse, restore your previous compose file and recreate the container. The original file remains in the watched folder, so no data is lost. For a controlled diagnosis,
+If a change makes things worse, restore your previous compose file and recreate the container. The original file remains in the watched folder, so no data is lost. For a controlled diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

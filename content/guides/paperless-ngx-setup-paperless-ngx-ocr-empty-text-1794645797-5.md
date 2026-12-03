@@ -31,8 +31,6 @@ Place one known scanned PDF into the watched volume, wait for the consume task t
 
 If a configuration change makes imports worse, revert the OCR-related environment variables to their previous values, restart the container, and re-import a copy of the test PDF rather than the original.
 
-If the log still shows no OCR activity after these checks,
+If the log still shows no OCR activity after these checks, [ask for help](/#consult) with the task log and a sample page.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the task log and a sample page.

@@ -33,8 +33,6 @@ Create a small text file inside the watched folder and watch the logs. A success
 
 ## Rollback note
 
-If a recent compose change caused this, restore the previous volume mapping and restart. Keep a copy of the original file before changing permissions. For hands-on diagnosis,
+If a recent compose change caused this, restore the previous volume mapping and restart. Keep a copy of the original file before changing permissions. For hands-on diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

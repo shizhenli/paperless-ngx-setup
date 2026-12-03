@@ -31,8 +31,6 @@ After correcting ownership with `chown -R UID:GID /path/to/import /path/to/data`
 
 If a permission change breaks other services sharing the volume, restore the previous ownership from your notes and adjust the container user instead. Keep a record of original UID, GID, and mount options before editing.
 
-If the checks still fail,
+If the checks still fail, [ask for help](/#consult) with the output of the id and ls commands.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the output of the id and ls commands.

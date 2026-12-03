@@ -35,8 +35,6 @@ Create a simple one-page PDF with clear black text on white, place it in the wat
 
 Before changing compose settings, back up the database and the `media` directory. If a change makes things worse, restore those backups and revert the compose file. Re-importing the same file after a fix is safe once you confirm deduplication is not blocking it.
 
-If these checks leave you with **paperless ngx ocr empty text** and no clear cause,
+If these checks leave you with **paperless ngx ocr empty text** and no clear cause, [ask for help](/#consult) with your compose file and consumer logs.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your compose file and consumer logs.

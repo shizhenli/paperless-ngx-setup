@@ -35,8 +35,6 @@ Create a simple text file in the watched folder: `echo "test" > /path/to/consume
 
 If changes make things worse, revert your Docker Compose volume mappings and permission changes to the last known working state. Keep a backup of your compose file before editing.
 
-If the folder still is not detected after these checks,
+If the folder still is not detected after these checks, [ask for help](/#consult) for a guided review of your Docker setup.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) for a guided review of your Docker setup.

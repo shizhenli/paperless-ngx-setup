@@ -24,8 +24,6 @@ After changing ownership, ensure the directories are readable and writable by th
 ## Rollback and recovery
 If you need to revert ownership changes, note the original owner from the earlier `ls -ln` output and restore it with `chown`. Always back up your data before making bulk permission changes.
 
-If the **paperless ngx permission denied** error persists after these steps, there may be underlying issues with volume mounts or SELinux. For personalized assistance,
+If the **paperless ngx permission denied** error persists after these steps, there may be underlying issues with volume mounts or SELinux. For personalized assistance, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

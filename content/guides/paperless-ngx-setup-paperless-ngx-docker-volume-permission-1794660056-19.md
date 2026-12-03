@@ -33,8 +33,6 @@ Create a test file in the import volume: `docker exec -it paperless-ngx touch /u
 
 ## Rollback and recovery
 
-If the container fails to start after changing ownership, revert the previous ownership with your backup or restore the compose user setting. Keep a note of the original UID/GID before changes. If access still fails,
+If the container fails to start after changing ownership, revert the previous ownership with your backup or restore the compose user setting. Keep a note of the original UID/GID before changes. If access still fails, [ask for help](/#consult) with the output of the id and ls commands.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the output of the id and ls commands.

@@ -33,8 +33,6 @@ Send a test email with a small PDF attachment. Watch the container logs with `do
 
 ## Rollback note
 
-If changes make things worse, revert the mail rule to its previous filter and attachment settings, then restart the container. For deeper diagnosis,
+If changes make things worse, revert the mail rule to its previous filter and attachment settings, then restart the container. For deeper diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

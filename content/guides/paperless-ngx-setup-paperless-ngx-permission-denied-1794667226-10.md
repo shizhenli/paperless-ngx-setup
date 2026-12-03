@@ -31,8 +31,6 @@ Restart the container with `docker compose restart paperless-ngx`. Then place a 
 
 If ownership changes cause other services to lose access, note the original owner with `stat -c '%u:%g' /path/to/import` before changing it, and restore with `chown` if needed. Avoid recursive changes on shared volumes without recording the previous state.
 
-If the checks still fail,
+If the checks still fail, [ask for help](/#consult) with the output of the `id` and `ls -ln` commands.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the output of the `id` and `ls -ln` commands.

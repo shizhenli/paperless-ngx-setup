@@ -29,8 +29,6 @@ Create a small test file, import it, then copy the exact same file back into the
 
 ## Rollback and recovery
 
-If duplicates already exist, delete the extra record from the Documents list, but keep the original file. Before retrying, move the re-imported file out of the watched volume to avoid a loop. If the behavior persists after these checks,
+If duplicates already exist, delete the extra record from the Documents list, but keep the original file. Before retrying, move the re-imported file out of the watched volume to avoid a loop. If the behavior persists after these checks, [ask for help](/#consult) with the checksums and container logs so the **paperless ngx duplicate documents** issue can be diagnosed precisely.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with the checksums and container logs so the **paperless ngx duplicate documents** issue can be diagnosed precisely.

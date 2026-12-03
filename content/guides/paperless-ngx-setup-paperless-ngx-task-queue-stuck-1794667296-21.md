@@ -31,8 +31,6 @@ If the task remains pending after the worker is healthy, cancel it from the task
 
 Create a small text file in the watched volume. Watch the task list until it reaches success, then search for the document title. If that test file becomes searchable, the queue is working. If it also stalls, the problem is environmental, not file-specific.
 
-If the queue still does not drain, treat it as a **paperless ngx task queue stuck** condition and gather the task ID, consumer logs, and volume permissions before changing configuration. For guided diagnosis,
+If the queue still does not drain, treat it as a **paperless ngx task queue stuck** condition and gather the task ID, consumer logs, and volume permissions before changing configuration. For guided diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

@@ -35,8 +35,6 @@ Place a single clean, 300 DPI scanned PDF into the watched volume. Wait for the 
 
 Before changing language packs or image settings, copy your compose file and note the current image tag. If a change breaks consumption, restore the previous compose file and restart the stack. Re-upload the test PDF to confirm recovery.
 
-If these checks do not resolve your **paperless ngx ocr not working** case,
+If these checks do not resolve your **paperless ngx ocr not working** case, [ask for help](/#consult) with your logs and test PDF details.
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult) with your logs and test PDF details.

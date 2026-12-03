@@ -29,8 +29,6 @@ Check `docker logs <container>` for consumer startup lines and permission errors
 
 ## Rollback and recovery
 
-Before changing mounts, stop the container and back up your compose file and data directory. If a mount edit breaks startup, restore the previous compose file and restart. For persistent issues,
+Before changing mounts, stop the container and back up your compose file and data directory. If a mount edit breaks startup, restore the previous compose file and restart. For persistent issues, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Send a plain email with one small PDF attachment to the watched mailbox. Watch t
 
 If a change breaks imports, disable the mail rule, restore the previous consume path in your Docker volume mapping, and restart the container. Keep a copy of any files already in consume before adjusting permissions.
 
-For hands-on help with your specific Docker layout,
+For hands-on help with your specific Docker layout, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

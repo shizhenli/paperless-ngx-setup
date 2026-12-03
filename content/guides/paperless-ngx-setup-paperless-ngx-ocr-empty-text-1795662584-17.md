@@ -29,8 +29,6 @@ Create a simple one-page PDF with clear typed text, drop it into the watched vol
 
 ## Rollback and recovery
 
-If a test change breaks imports, revert the environment variable and restart the container. Re-import the original file after fixing permissions or language. For deeper diagnosis of **paperless ngx ocr empty text**,
+If a test change breaks imports, revert the environment variable and restart the container. Re-import the original file after fixing permissions or language. For deeper diagnosis of **paperless ngx ocr empty text**, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

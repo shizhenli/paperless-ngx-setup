@@ -25,8 +25,6 @@ Create a small text file directly inside the host watched folder, wait up to a m
 
 ## Rollback and recovery
 
-If changes make things worse, restore your previous compose volume mapping and restart the container. Keep a copy of the original compose file before editing. For guided diagnosis,
+If changes make things worse, restore your previous compose volume mapping and restart the container. Keep a copy of the original compose file before editing. For guided diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).

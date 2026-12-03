@@ -27,8 +27,6 @@ Place a small, known-good PDF into the watched volume and watch the tasks view. 
 
 ## Rollback and recovery
 
-If a restart does not clear the queue, stop the consumer, move the stuck file out of the watched volume, and start the consumer again. Once the queue empties, re-import the file after fixing its permissions or format. If you need a guided diagnosis,
+If a restart does not clear the queue, stop the consumer, move the stuck file out of the watched volume, and start the consumer again. Once the queue empties, re-import the file after fixing its permissions or format. If you need a guided diagnosis, [ask for help](/#consult).
 
 ![A scanned document and Paperless-ngx search result on a laptop](/images/service-detail-960.webp "Paperless-ngx OCR and search verification")
-
-[Ask for help](/#consult).
